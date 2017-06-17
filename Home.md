@@ -2,6 +2,7 @@
 ## Main pages
 * [[How to use.|How-to-use]]
 * [[How it works.|How-it-works]]
+* [[About ASBindGen configuration file.|About-ASBindGen-configuration-file]]
 * [[Integration to CMake project.|Integration-to-CMake-project]]
 * [Sample Urho3D project.](https://github.com/KonstantinTomashevich/as-bin-gen-sample-project)
 
