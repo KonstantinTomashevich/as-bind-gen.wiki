@@ -4,7 +4,7 @@
 3. `ASBindGen` loads configuration from specified configuration file.
 
 ## Parse input files
-1. `ASBindGen` parses all input files, specified in configuration file. If any parsing error occurred, `ASBindGen` will exit.
+1. `ASBindGen` parses all input files, specified in configuration file. Parser uses command-comments, such as `//@ASBindGen Function` or `//@ASBindGen Class`. If any parsing error occurred, `ASBindGen` will exit.
 2. `ASBindGen` applies binding arguments to bindables.
 3. `ASBindGen` prints all bindables.
 
